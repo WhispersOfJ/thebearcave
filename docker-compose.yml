@@ -426,7 +426,7 @@ services:
     profiles: [maintenance]
     restart: "no"
     # tag: 8 (v8.x; upstream mutates the :8 tag — bump digest manually on major)
-    image: ghcr.io/recyclarr/recyclarr:8@sha256:6e69e009e1cd7493ff6093e8e187b5d3788c75b4a2c0c5127b6a1beda1c19728
+    image: ghcr.io/recyclarr/recyclarr:9@sha256:4973d11b18b5ef09fb226f4161eecb16434ff7e6b43c56d50fceb52fb22c66c7
     mem_limit: 128m
     cpus: "0.5"
     user: "${PUID}:${PGID}"
